@@ -20,6 +20,10 @@ spec:
   scope: Namespaced
   versions:
   - additionalPrinterColumns:
+    - description: Cilium endpoint id
+      jsonPath: .status.id
+      name: Endpoint ID
+      type: integer
     - description: Security Identity
       jsonPath: .status.identity.id
       name: Security Identity
